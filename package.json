@@ -1,0 +1,27 @@
+{
+  "name": "ai-delivery-office",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Monorepo for AI Delivery Office (frontend, backend, shared, db)",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "shared",
+    "db"
+  ],
+  "scripts": {
+    "build": "npm run -w backend build && npm run -w frontend build",
+    "dev": "concurrently -n backend,frontend -c green,blue \"npm run -w backend dev\" \"npm run -w frontend dev\"",
+    "test": "npm run -w backend test",
+    "lint": "npm run -w backend lint && npm run -w frontend lint",
+    "format": "prettier --write .",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down -v",
+    "postinstall": "npm run -w db prisma:generate"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1",
+    "prettier": "^3.3.3"
+  }
+}
+

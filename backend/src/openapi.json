@@ -1,0 +1,13 @@
+{
+  "openapi": "3.0.0",
+  "info": { "title": "AI Delivery Office API", "version": "0.1.0" },
+  "paths": {
+    "/api/agents/summarize": { "post": { "responses": { "200": { "description": "OK" } } } },
+    "/api/agents/release-notes": { "post": { "responses": { "200": { "description": "OK" } } } },
+    "/api/agents/risks": { "post": { "responses": { "200": { "description": "OK" } } } },
+    "/api/slack/webhook": { "post": { "responses": { "200": { "description": "OK" } } } },
+    "/api/config": { "get": { "responses": { "200": { "description": "OK" } } } }
+  }
+}
+
+
